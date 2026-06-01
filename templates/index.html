@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{.Title}}</title>
+  <meta name="description" content="{{.Description}}">
+  <meta name="author" content="AG Nieve">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{.SiteURL}}/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="AG Nieve">
+  <meta property="og:title" content="{{.Title}}">
+  <meta property="og:description" content="{{.Description}}">
+  <meta property="og:url" content="{{.SiteURL}}/">
+  <meta property="og:image" content="{{.ShareImage}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="profile:first_name" content="AG">
+  <meta property="profile:last_name" content="Nieve">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{.Title}}">
+  <meta name="twitter:description" content="{{.Description}}">
+  <meta name="twitter:image" content="{{.ShareImage}}">
+  <meta name="theme-color" content="#0a56d6">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" type="image/png" href="https://purnewas.sirv.com/ag-logo-cropped.png">
+  <link rel="apple-touch-icon" href="https://purnewas.sirv.com/ag-logo-cropped.png">
+  <link rel="preload" href="/static/assets/images/hero-bg-1280.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="/static/css/styles.css?v={{.AssetVersion}}">
+  <script src="/static/js/app.js?v={{.AssetVersion}}" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "AG Nieve",
+      "jobTitle": "Senior Full Stack Developer",
+      "url": "{{.SiteURL}}/",
+      "email": "mailto:{{.Email}}",
+      "telephone": "{{.Phone}}",
+      "image": "{{.SiteURL}}/static/assets/images/ag-nieve-portrait-720.jpg",
+      "sameAs": [
+        "https://github.com/{{.GitHub}}"
+      ],
+      "knowsAbout": [
+        "React.js",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Laravel",
+        "Django",
+        "Go",
+        "Shopify",
+        "GraphQL",
+        "OpenAI API",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Digos City",
+        "addressRegion": "Davao del Sur",
+        "addressCountry": "PH"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand magnetic" href="#top" aria-label="AG Nieve home">
+      <img src="https://purnewas.sirv.com/ag-logo-cropped.png" alt="AG Nieve logo" width="82" height="82">
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Senior Full Stack Developer</p>
+        <h1>AG Nieve</h1>
+        <p class="hero-copy">I build production-ready web, mobile, backend, e-commerce, and AI-enabled systems for remote teams, international companies, and business operations that need reliable software.</p>
+        <div class="hero-actions">
+          <a class="button primary magnetic" href="#projects">View Projects</a>
+          <a class="button secondary magnetic" href="/resume" download>Download Resume</a>
+          <a class="button ghost magnetic" href="mailto:{{.Email}}">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-panel reveal" aria-label="Career snapshot">
+        <dl class="snapshot-list">
+          <div>
+            <dt>8</dt>
+            <dd><span>Years experience</span>Web, mobile, backend, commerce, AI, and production support.</dd>
+          </div>
+          <div>
+            <dt>5</dt>
+            <dd><span>Product layers</span>Frontend, APIs, mobile, databases, integrations, and servers.</dd>
+          </div>
+          <div>
+            <dt>Ops</dt>
+            <dd><span>Production-minded</span>Deployment, integrations, server management, and long-term support.</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="intro section-shell reveal" id="about">
+      <div class="intro-copy">
+        <h2>Senior full stack developer for product teams that need reliable execution across the stack.</h2>
+        <p>I build and maintain production systems across web, mobile, backend, databases, e-commerce, integrations, AI-enabled workflows, and server operations.</p>
+        <p>My background spans government systems, remote startups, agencies, and international teams where delivery, maintainability, and production support matter.</p>
+      </div>
+      <figure class="profile-portrait tilt-card" aria-label="Portrait of AG Nieve">
+        <picture>
+          <source srcset="/static/assets/images/ag-nieve-portrait-480.webp 480w, /static/assets/images/ag-nieve-portrait-720.webp 720w" sizes="(max-width: 820px) 320px, 360px" type="image/webp">
+          <img src="/static/assets/images/ag-nieve-portrait-720.jpg" alt="AG Nieve, senior full stack developer" width="720" height="960" loading="lazy">
+        </picture>
+      </figure>
+    </section>
+
+    <section class="section-shell stack-section" id="stack">
+      <div class="section-heading stack-heading reveal">
+        <h2>Core stack</h2>
+      </div>
+      <div class="stack-grid">
+        {{range .Stacks}}
+        <div class="stack-group reveal tilt-card">
+          <h3>{{.Name}}</h3>
+          <div class="stack-list">
+            {{range .Items}}
+            <span class="stack-chip">
+              {{if .Icon}}<img src="{{.Icon}}" alt="" loading="lazy">{{else}}<span class="text-icon">{{slice .Name 0 2}}</span>{{end}}
+              {{.Name}}
+            </span>
+            {{end}}
+          </div>
+        </div>
+        {{end}}
+      </div>
+    </section>
+
+    <section class="section-shell" id="projects">
+      <div class="section-heading reveal">
+        <h2>Systems built for operations, automation, public service, and customer workflows.</h2>
+      </div>
+      <div class="project-grid">
+        {{range .Featured}}
+        <article class="project-card reveal tilt-card">
+          <div class="project-meta">
+            <span>{{.Company}}</span>
+            <span>{{.Kind}}</span>
+          </div>
+          <h3>{{.Name}}</h3>
+          <p>{{.Summary}}</p>
+          <ul>
+            {{range .Points}}<li>{{.}}</li>{{end}}
+          </ul>
+          <div class="tech-list" aria-label="Technologies used for {{.Name}}">
+            {{range .TechItems}}
+            <span class="tech-chip tech-chip-icon-only" role="img" aria-label="{{.Name}}" title="{{.Name}}">
+              {{if .Icon}}<img src="{{.Icon}}" alt="" loading="lazy">{{else}}<span class="text-icon">{{slice .Name 0 2}}</span>{{end}}
+            </span>
+            {{end}}
+          </div>
+        </article>
+        {{end}}
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="section-heading reveal">
+        <h2>More production and client-facing systems.</h2>
+      </div>
+      <div class="compact-grid">
+        {{range .Additional}}
+        <article class="compact-card reveal">
+          <h3>{{.Name}}</h3>
+          <p>{{.Summary}}</p>
+          <div class="tech-list compact-tech-list" aria-label="Technologies used for {{.Name}}">
+            {{range .TechItems}}
+            <span class="tech-chip tech-chip-icon-only" role="img" aria-label="{{.Name}}" title="{{.Name}}">
+              {{if .Icon}}<img src="{{.Icon}}" alt="" loading="lazy">{{else}}<span class="text-icon">{{slice .Name 0 2}}</span>{{end}}
+            </span>
+            {{end}}
+          </div>
+        </article>
+        {{end}}
+      </div>
+    </section>
+
+    <section class="section-shell timeline-section" id="experience">
+      <div class="section-heading reveal">
+        <h2>Remote, international, agency, startup, and government delivery.</h2>
+      </div>
+      <div class="timeline">
+        {{range .Experiences}}
+        <article class="timeline-item reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div>
+            <span>{{.Years}}</span>
+            <h3>{{.Company}}</h3>
+            <strong>{{.Role}}</strong>
+            <p>{{.Summary}}</p>
+          </div>
+        </article>
+        {{end}}
+      </div>
+    </section>
+
+    <section class="contact section-shell reveal" id="contact">
+      <h2>Available for remote senior full stack roles and full-time opportunities.</h2>
+      <div class="contact-row">
+        <a class="contact-link magnetic" href="mailto:{{.Email}}">{{.Email}}</a>
+        <a class="contact-link magnetic" href="tel:+639568138851">{{.Phone}}</a>
+        <a class="contact-link magnetic" href="https://github.com/{{.GitHub}}" rel="noreferrer" target="_blank">GitHub: {{.GitHub}}</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>AG Nieve</span>
+    <span>Senior Full Stack Developer</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AG Nieve Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #0b1728;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10.4pt;
+      line-height: 1.45;
+    }
+
+    .resume {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: 1fr 250px;
+      gap: 20px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #0f69d8;
+    }
+
+    .identity {
+      min-width: 0;
+    }
+
+    .identity-row {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+
+    h1 {
+      color: #07182e;
+      font-size: 31pt;
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .role {
+      margin-top: 8px;
+      color: #0f69d8;
+      font-size: 11pt;
+      font-weight: 800;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+    }
+
+    .summary {
+      margin-top: 12px;
+      max-width: 520px;
+      color: #32435c;
+      font-size: 10.8pt;
+    }
+
+    .contact {
+      min-width: 0;
+      padding-top: 2px;
+      color: #273a55;
+      font-size: 9.6pt;
+      text-align: right;
+    }
+
+    .headshot {
+      width: 108px;
+      height: 108px;
+      border: 2px solid #d9e8fb;
+      border-radius: 10px;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .contact-lines {
+      min-width: 0;
+    }
+
+    .contact a {
+      color: #0f69d8;
+      text-decoration: none;
+    }
+
+    .contact div + div {
+      margin-top: 4px;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 25px;
+      padding-top: 18px;
+    }
+
+    section + section {
+      margin-top: 18px;
+    }
+
+    h2 {
+      margin-bottom: 8px;
+      color: #0f69d8;
+      font-size: 10pt;
+      font-weight: 900;
+      letter-spacing: 1.45px;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      color: #0b1728;
+      font-size: 11.5pt;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin-top: 2px;
+      color: #5a6a80;
+      font-size: 9.5pt;
+      font-weight: 700;
+    }
+
+    .stack-list,
+    .project-list {
+      display: grid;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .stack-list li {
+      padding: 7px 8px;
+      border: 1px solid #d9e4f3;
+      border-left: 3px solid #2d9cff;
+      border-radius: 7px;
+      background: #f6faff;
+      color: #2d3e57;
+      font-size: 9.3pt;
+    }
+
+    .stack-list strong {
+      display: block;
+      color: #0b1728;
+      font-size: 9.4pt;
+    }
+
+    .experience-item {
+      break-inside: avoid;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #d9e4f3;
+    }
+
+    .experience-item + .experience-item {
+      padding-top: 14px;
+    }
+
+    .experience-item ul,
+    .project-card ul {
+      margin: 8px 0 0;
+      padding-left: 17px;
+    }
+
+    li {
+      margin: 3px 0;
+      color: #26384f;
+    }
+
+    .education p,
+    .small-note {
+      color: #31425a;
+      font-size: 9.7pt;
+    }
+
+    .sidebar {
+      padding-right: 2px;
+    }
+
+    .highlight {
+      padding: 11px;
+      border-radius: 8px;
+      background: #082a55;
+      color: #ffffff;
+    }
+
+    .highlight strong {
+      display: inline;
+      margin-right: 6px;
+      color: #7dd9ff;
+      font-size: 21pt;
+      line-height: 1;
+      vertical-align: -1px;
+    }
+
+    .highlight .highlight-lead {
+      display: inline;
+      color: #ffffff;
+      font-size: 10.2pt;
+    }
+
+    .highlight .highlight-detail {
+      display: block;
+      margin-top: 3px;
+      color: #d8ebff;
+      font-size: 9.6pt;
+      text-align: left;
+    }
+
+    @media print {
+      .resume {
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="masthead">
+      <div class="identity">
+        <div class="identity-row">
+          <img class="headshot" src="my-face-for-resume.png" alt="Portrait of AG Nieve">
+          <div>
+            <h1>AG Nieve</h1>
+            <p class="role">Senior Full Stack Developer</p>
+          </div>
+        </div>
+        <p class="summary">Senior full stack developer with 8 years of experience building production web, mobile, backend, e-commerce, fulfillment, and AI-enabled systems for remote teams, agencies, government operations, and international companies.</p>
+      </div>
+      <address class="contact">
+        <div class="contact-lines">
+          <div>Digos City, Davao del Sur, Philippines</div>
+          <div><a href="mailto:contact@agnieve.com">contact@agnieve.com</a></div>
+          <div><a href="tel:+639568138851">+63 956 813 8851</a></div>
+          <div><a href="https://github.com/agnieve70">github.com/agnieve70</a></div>
+          <div><a href="https://www.agnieve.com">www.agnieve.com</a></div>
+        </div>
+      </address>
+    </header>
+
+    <div class="content">
+      <aside class="sidebar">
+        <section>
+          <h2>Profile</h2>
+          <div class="highlight">
+            <strong>8</strong>
+            <span class="highlight-lead">years shipping software</span>
+            <span class="highlight-detail">across frontend, mobile, backend, data, commerce, AI, integrations, deployment, and production support.</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Core Stack</h2>
+          <ul class="stack-list">
+            <li><strong>Frontend</strong>React.js, Next.js, TanStack Start, JavaScript, TypeScript</li>
+            <li><strong>Mobile</strong>React Native, Expo, Flutter</li>
+            <li><strong>Backend</strong>Node.js, Express.js, NestJS, PHP, Laravel, CodeIgniter, Django, Go</li>
+            <li><strong>Data</strong>MySQL, PostgreSQL, MongoDB, Convex</li>
+            <li><strong>Platforms</strong>Shopify, WordPress, GraphQL, OpenAI API, Ubuntu Linux</li>
+          </ul>
+        </section>
+
+        <section class="education">
+          <h2>Education</h2>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p>University of Mindanao Digos College</p>
+          <p>Graduated 2020</p>
+        </section>
+      </aside>
+
+      <div>
+        <section>
+          <h2>Professional Experience</h2>
+          <article class="experience-item">
+            <h3>Freelance Period</h3>
+            <p class="meta">Senior Full Stack Developer | Remote | 2024 - 2026</p>
+            <ul>
+              <li>Built and maintained fulfillment platforms, shipping APIs, AI tools, Shopify workflows, company website functionality, and internal business systems.</li>
+              <li>Developed production features across TypeScript, Next.js, TanStack Start, Convex, Go, Node.js, PHP, GraphQL, PostgreSQL, and MySQL.</li>
+              <li>Supported order processing, shipment logic, integrations, and long-term maintainability for operational teams.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <h3>Castle Digital</h3>
+            <p class="meta">Full Stack Developer | International Remote | 2022 - 2024</p>
+            <ul>
+              <li>Delivered web, mobile, API, and database features for international client projects across AI applications, booking systems, and cryptocurrency education platforms.</li>
+              <li>Worked with React.js, Next.js, React Native, Expo, Node.js, Express.js, NestJS, Python, MySQL, PostgreSQL, and MongoDB.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <h3>XTendly</h3>
+            <p class="meta">Full Stack Developer | Remote | 2020 - 2022</p>
+            <ul>
+              <li>Developed and maintained web applications, mobile applications, backend services, database workflows, and WordPress-related systems.</li>
+              <li>Supported document management, affiliate, e-commerce, API integration, and production maintenance work.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <h3>ICT Department, Digos City Government</h3>
+            <p class="meta">Full Stack Developer | Digos City, Philippines | 2018 - 2020</p>
+            <ul>
+              <li>Built government systems for job order management, emergency response, risk reduction, public health tracking, reporting, and administrative workflows.</li>
+              <li>Supported server-side operations and production systems for civic and public service use cases.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
