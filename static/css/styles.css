@@ -415,19 +415,17 @@ h3 {
   width: min(100%, 360px);
   margin: 0;
   justify-self: end;
-  border: 1px solid rgba(144, 197, 255, 0.3);
-  border-radius: 8px;
-  padding: 0.72rem;
-  background:
-    linear-gradient(145deg, rgba(47, 140, 255, 0.2), rgba(6, 18, 37, 0.3)),
-    rgba(8, 25, 52, 0.72);
-  box-shadow: 0 28px 90px rgba(2, 8, 23, 0.36);
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
   overflow: hidden;
 }
 
 .profile-portrait::before {
   position: absolute;
-  inset: 0.72rem;
+  inset: 0;
   z-index: 1;
   content: "";
   border-radius: 6px;
@@ -438,7 +436,7 @@ h3 {
 .profile-portrait img {
   width: 100%;
   height: clamp(340px, 34vw, 440px);
-  border-radius: 6px;
+  border-radius: 8px;
   object-fit: cover;
   object-position: 50% 14%;
   filter: saturate(0.92) contrast(1.04);
